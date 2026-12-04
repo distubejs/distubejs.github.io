@@ -868,14 +868,6 @@
 					"variant": "declaration",
 					"kind": 16,
 					"flags": {},
-					"comment": {
-						"summary": [
-							{
-								"kind": "text",
-								"text": "The video is private."
-							}
-						]
-					},
 					"type": {
 						"type": "literal",
 						"value": "PRIVATE"
