@@ -4268,15 +4268,7 @@
 						"summary": [
 							{
 								"kind": "text",
-								"text": "Milliseconds to start at, for a format without a "
-							},
-							{
-								"kind": "code",
-								"text": "`url`"
-							},
-							{
-								"kind": "text",
-								"text": " and without "
+								"text": "Milliseconds to start at, without "
 							},
 							{
 								"kind": "code",
@@ -4284,7 +4276,15 @@
 							},
 							{
 								"kind": "text",
-								"text": ". The stream sends the\ninitialization segment, then media from the segment containing this time, and reports no total."
+								"text": ", for a format without a "
+							},
+							{
+								"kind": "code",
+								"text": "`url`"
+							},
+							{
+								"kind": "text",
+								"text": " or a WebM or MP4 file with a seek index.\nThe stream sends the file's header and seek index, then media from the segment containing this time, and reports\nno total. A read that moves between SABR and a URL continues at the next segment."
 							}
 						]
 					},
@@ -7227,15 +7227,7 @@
 						"summary": [
 							{
 								"kind": "text",
-								"text": "Milliseconds to start at, for a format without a "
-							},
-							{
-								"kind": "code",
-								"text": "`url`"
-							},
-							{
-								"kind": "text",
-								"text": " and without "
+								"text": "Milliseconds to start at, without "
 							},
 							{
 								"kind": "code",
@@ -7243,7 +7235,15 @@
 							},
 							{
 								"kind": "text",
-								"text": ". The stream sends the\ninitialization segment, then media from the segment containing this time, and reports no total."
+								"text": ", for a format without a "
+							},
+							{
+								"kind": "code",
+								"text": "`url`"
+							},
+							{
+								"kind": "text",
+								"text": " or a WebM or MP4 file with a seek index.\nThe stream sends the file's header and seek index, then media from the segment containing this time, and reports\nno total. A read that moves between SABR and a URL continues at the next segment."
 							}
 						]
 					},
@@ -11205,7 +11205,7 @@
 						"summary": [
 							{
 								"kind": "text",
-								"text": "Starts a BotGuard worker thread and resolves once it can mint; rejects if BotGuard refuses the environment. A "
+								"text": "Starts a BotGuard child process and resolves once it can mint; rejects if BotGuard refuses the environment. A "
 							},
 							{
 								"kind": "code",
@@ -11513,7 +11513,7 @@
 		},
 		{
 			"kind": "text",
-			"text": "\n- Downloads that resume on their own when YouTube cuts a URL off\n- Live streams over HLS or DASH\n- SABR-only formats, which on some clients means everything above 360p\n- Signatures solved locally, no remote service\n- Age-restricted videos with a cookie\n- PO tokens minted in a worker thread with no setup, for the clients that need one\n- Proxies through any "
+			"text": "\n- Downloads that resume on their own when YouTube cuts a URL off\n- Live streams over HLS or DASH\n- SABR-only formats, which on some clients means everything above 360p\n- Signatures solved locally, no remote service\n- Age-restricted videos with a cookie\n- PO tokens minted in a child process with no setup, for the clients and SABR sessions that need one\n- Proxies through any "
 		},
 		{
 			"kind": "code",
